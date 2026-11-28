@@ -4,7 +4,7 @@
 
 `████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **2,253 / 11,167** eBird species
 
-**28 sets** by **28 artists** across **16 countries** · 4 more species half done (one pose) · complete or nearly: Latvia, Singapore · updated 2026-11-22
+**28 sets** by **28 artists** across **16 countries** · 4 more species half done (one pose) · complete or nearly: Latvia, Singapore · updated 2026-11-28
 
 Kachō-e / Japanese woodblock bird illustrations in the [Avian Visitors](https://theodore.net/projects/AvianVisitors/) style, listed by country. Each set lives in its artist's own repository; follow the links for the images. "Illustrated" counts species with both poses painted by any set, against that country's eBird species list. Explore it all on the map: **[Bird Atlas](https://birds.tandarra.net/atlas.html)**.
 
@@ -55,13 +55,13 @@ Kachō-e / Japanese woodblock bird illustrations in the [Avian Visitors](https:/
 | United Kingdom | robsnow68 | [robsnow68/AvianVisitors](https://github.com/robsnow68/AvianVisitors/tree/avian-visitors) | 80 | CC BY-NC-SA 4.0 |
 | Northeast US | Jesse G (jgrushack) | [jgrushack/AvianVisitors](https://github.com/jgrushack/AvianVisitors/tree/avian-visitors) | 65 | CC BY-NC-SA 4.0 |
 | Central Europe | Cyril Michel (cyril-0815) | [cyril-0815/AvianVisitors](https://github.com/cyril-0815/AvianVisitors/tree/avian-visitors) | 48 | CC BY-NC-SA 4.0 |
-| Eastern US (Indian Ridge Road) | Scott Friedman | [scott-friedman/AvianVisitors](https://github.com/scott-friedman/AvianVisitors/tree/avian-visitors) | 38 | CC BY-NC-SA 4.0 |
+| Eastern US (Indian Ridge Road) | Scott Friedman | [scott-friedman/AvianVisitors](https://github.com/scott-friedman/AvianVisitors/tree/avian-visitors) | 39 | CC BY-NC-SA 4.0 |
 | Germany | bassrelic | [bassrelic/AvianVisitors-German-Fork](https://github.com/bassrelic/AvianVisitors-German-Fork/tree/add_german_species) | 36 | CC BY-NC-SA 4.0 |
 | Netherlands (garden birds) | sjoerdcoen | [sjoerdcoen/AvianVisitors](https://github.com/sjoerdcoen/AvianVisitors/tree/avian-visitors) | 25 | CC BY-NC-SA 4.0 |
 | Germany | crsct | [crsct/AvianVisitors-German](https://github.com/crsct/AvianVisitors-German/tree/avian-visitors) | 20 | CC BY-NC-SA 4.0 |
 | Río de la Plata (Uruguay / Argentina) | Tadeo (tadeongmi) | [tadeongmi/AvianVisitors](https://github.com/tadeongmi/AvianVisitors/tree/avian-visitors) | 16 | CC BY-NC-SA 4.0 |
 | Canberra / ACT, Australia | opurtell | [opurtell/AvianVisitorsACT](https://github.com/opurtell/AvianVisitorsACT/tree/main) | 6 | CC BY-NC-SA 4.0 |
 
-**World:** 2,253 of 11,167 eBird species illustrated (20.2%), updated 2026-11-22.
+**World:** 2,253 of 11,167 eBird species illustrated (20.2%), updated 2026-11-28.
 
 Sets are those in the Avian Visitors "Japanese Woodblock" community bundle catalogue ([avianvisitors.com/bundles](https://avianvisitors.com/bundles)). Each image is credited to the set that added it first, so forks are credited only for the birds they added. Sets without a licence file are counted and linked but their images are not reproduced here. Know of another set? Publish it at [avianvisitors.com/bundles](https://avianvisitors.com/bundles) and open an issue here.
